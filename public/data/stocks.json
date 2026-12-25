@@ -1,1 +1,776 @@
-{}
+{
+  "7203": {
+    "price": 3540.0,
+    "change": -8.0,
+    "changePercent": -0.2254791431792559,
+    "dividend": {
+      "rate": 100.0,
+      "yield": 2.82,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:30.077944"
+  },
+  "7267": {
+    "price": 1870.0,
+    "change": -7.5,
+    "changePercent": -0.3994673768308922,
+    "dividend": {
+      "rate": 70.0,
+      "yield": 3.74,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:30.896425"
+  },
+  "7201": {
+    "price": 281.29998779296875,
+    "change": -7.800018310546875,
+    "changePercent": -2.698034640564479,
+    "dividend": {
+      "rate": 0,
+      "yield": 0,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:31.630706"
+  },
+  "6758": {
+    "price": 4261.0,
+    "change": -12.0,
+    "changePercent": -0.28083313831032064,
+    "dividend": {
+      "rate": 30.0,
+      "yield": 0.7,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:32.378995"
+  },
+  "6752": {
+    "price": 2903.5,
+    "change": -50.5,
+    "changePercent": -1.7095463777928235,
+    "dividend": {
+      "rate": 47.0,
+      "yield": 1.62,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:33.072588"
+  },
+  "6501": {
+    "price": 5897.0,
+    "change": 18.0,
+    "changePercent": 0.30617451947610136,
+    "dividend": {
+      "rate": 59.0,
+      "yield": 1.0,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:33.841967"
+  },
+  "6702": {
+    "price": 4195.0,
+    "change": 72.0,
+    "changePercent": 1.7463012369633761,
+    "dividend": {
+      "rate": 60.0,
+      "yield": 1.43,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:34.613860"
+  },
+  "6701": {
+    "price": 5951.0,
+    "change": 90.0,
+    "changePercent": 1.5355741341068077,
+    "dividend": {
+      "rate": 42.0,
+      "yield": 0.71,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:35.338851"
+  },
+  "7751": {
+    "price": 5059.0,
+    "change": 41.0,
+    "changePercent": 0.8170585890793145,
+    "dividend": {
+      "rate": 160.0,
+      "yield": 3.16,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:36.276706"
+  },
+  "4901": {
+    "price": 4280.0,
+    "change": 33.0,
+    "changePercent": 0.7770190722863198,
+    "dividend": {
+      "rate": 72.5,
+      "yield": 1.69,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:37.026369"
+  },
+  "8035": {
+    "price": 8022.0,
+    "change": -186.0,
+    "changePercent": -2.2660818713450293,
+    "dividend": {
+      "rate": 155.8,
+      "yield": 1.94,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:37.684731"
+  },
+  "6146": {
+    "price": 45630.0,
+    "change": -190.0,
+    "changePercent": -0.41466608467917937,
+    "dividend": {
+      "rate": 562.0,
+      "yield": 1.23,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:38.365093"
+  },
+  "6981": {
+    "price": 5219.0,
+    "change": -138.0,
+    "changePercent": -2.5760686951652043,
+    "dividend": {
+      "rate": 70.0,
+      "yield": 1.34,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:39.073412"
+  },
+  "6902": {
+    "price": 2083.0,
+    "change": 6.0,
+    "changePercent": 0.2888781896966779,
+    "dividend": {
+      "rate": 72.0,
+      "yield": 3.46,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:39.760310"
+  },
+  "9984": {
+    "price": 4439.0,
+    "change": -88.0,
+    "changePercent": -1.9438922023415066,
+    "dividend": {
+      "rate": 11.0,
+      "yield": 0.25,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:40.438987"
+  },
+  "9432": {
+    "price": 182.5,
+    "change": 2.1999969482421875,
+    "changePercent": 1.2201868613450026,
+    "dividend": {
+      "rate": 5.35,
+      "yield": 2.93,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:41.175101"
+  },
+  "9433": {
+    "price": 2895.0,
+    "change": 9.5,
+    "changePercent": 0.329232368740253,
+    "dividend": {
+      "rate": 82.0,
+      "yield": 2.83,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:41.875259"
+  },
+  "9434": {
+    "price": 252.0,
+    "change": 0.399993896484375,
+    "changePercent": 0.15898008218640733,
+    "dividend": {
+      "rate": 8.7,
+      "yield": 3.45,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:42.354573"
+  },
+  "8058": {
+    "price": 5050.0,
+    "change": -1.0,
+    "changePercent": -0.019798059790140567,
+    "dividend": {
+      "rate": 117.0,
+      "yield": 2.32,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:43.831462"
+  },
+  "9983": {
+    "price": 76420.0,
+    "change": 190.0,
+    "changePercent": 0.24924570379115832,
+    "dividend": {
+      "rate": 850.0,
+      "yield": 1.11,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:44.581601"
+  },
+  "3382": {
+    "price": 2265.0,
+    "change": 9.5,
+    "changePercent": 0.42119264021281316,
+    "dividend": {
+      "rate": 55.0,
+      "yield": 2.43,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:45.249569"
+  },
+  "8267": {
+    "price": 1154.5,
+    "change": 7.5,
+    "changePercent": 0.6538796861377506,
+    "dividend": {
+      "rate": 14.5,
+      "yield": 1.26,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:46.005565"
+  },
+  "8316": {
+    "price": 2945.0,
+    "change": -26.0,
+    "changePercent": -0.8751262201279031,
+    "dividend": {
+      "rate": 89.5,
+      "yield": 3.04,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:46.785663"
+  },
+  "8306": {
+    "price": 3040.0,
+    "change": -23.0,
+    "changePercent": -0.7508978126020242,
+    "dividend": {
+      "rate": 99.0,
+      "yield": 3.26,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:47.487874"
+  },
+  "8766": {
+    "price": 582.9000244140625,
+    "change": 4.60003662109375,
+    "changePercent": 0.7954412447161527,
+    "dividend": {
+      "rate": 15.67,
+      "yield": 2.69,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:48.306648"
+  },
+  "6861": {
+    "price": 15480.0,
+    "change": -190.0,
+    "changePercent": -1.2125079770261646,
+    "dividend": {
+      "rate": 120.0,
+      "yield": 0.78,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:48.957752"
+  },
+  "6273": {
+    "price": 63370.0,
+    "change": -2330.0,
+    "changePercent": -3.5464231354642313,
+    "dividend": {
+      "rate": 1000.0,
+      "yield": 1.58,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:49.611423"
+  },
+  "6954": {
+    "price": 6118.0,
+    "change": -136.0,
+    "changePercent": -2.1746082507195394,
+    "dividend": {
+      "rate": 128.3,
+      "yield": 2.1,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:50.239518"
+  },
+  "6367": {
+    "price": 23435.0,
+    "change": 40.0,
+    "changePercent": 0.1709767044240222,
+    "dividend": {
+      "rate": 360.0,
+      "yield": 1.54,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:50.841172"
+  },
+  "6506": {
+    "price": 4374.0,
+    "change": -189.0,
+    "changePercent": -4.142011834319527,
+    "dividend": {
+      "rate": 70.0,
+      "yield": 1.6,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:51.497466"
+  },
+  "4063": {
+    "price": 5483.0,
+    "change": -39.0,
+    "changePercent": -0.7062658457080767,
+    "dividend": {
+      "rate": 73.0,
+      "yield": 1.33,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:52.216722"
+  },
+  "5401": {
+    "price": 712.0999755859375,
+    "change": 7.699951171875,
+    "changePercent": 1.0931219342702339,
+    "dividend": {
+      "rate": 24.0,
+      "yield": 3.37,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:52.862623"
+  },
+  "5108": {
+    "price": 4408.0,
+    "change": 20.0,
+    "changePercent": 0.4557885141294439,
+    "dividend": {
+      "rate": 117.5,
+      "yield": 2.67,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:53.576079"
+  },
+  "4502": {
+    "price": 6962.0,
+    "change": -22.0,
+    "changePercent": -0.3150057273768614,
+    "dividend": {
+      "rate": 202.0,
+      "yield": 2.9,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:54.344366"
+  },
+  "4519": {
+    "price": 7273.0,
+    "change": 1.0,
+    "changePercent": 0.01375137513751375,
+    "dividend": {
+      "rate": 213.0,
+      "yield": 2.93,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:54.998968"
+  },
+  "4568": {
+    "price": 3025.0,
+    "change": -27.0,
+    "changePercent": -0.8846657929226737,
+    "dividend": {
+      "rate": 89.0,
+      "yield": 2.94,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:55.644651"
+  },
+  "4543": {
+    "price": 2777.5,
+    "change": 42.5,
+    "changePercent": 1.5539305301645339,
+    "dividend": {
+      "rate": 33.0,
+      "yield": 1.19,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:56.415532"
+  },
+  "6098": {
+    "price": 16365.0,
+    "change": 45.0,
+    "changePercent": 0.2757352941176471,
+    "dividend": {
+      "rate": 25.5,
+      "yield": 0.16,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:56.960362"
+  },
+  "7741": {
+    "price": 24925.0,
+    "change": 185.0,
+    "changePercent": 0.7477768795472919,
+    "dividend": {
+      "rate": 330.0,
+      "yield": 1.32,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:57.575920"
+  },
+  "7974": {
+    "price": 9452.0,
+    "change": 122.0,
+    "changePercent": 1.307609860664523,
+    "dividend": {
+      "rate": 253.0,
+      "yield": 2.68,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:58.260124"
+  },
+  "4661": {
+    "price": 3505.0,
+    "change": 11.0,
+    "changePercent": 0.31482541499713795,
+    "dividend": {
+      "rate": 17.0,
+      "yield": 0.49,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:27:58.987785"
+  },
+  "4385": {
+    "price": 3915.0,
+    "change": -66.0,
+    "changePercent": -1.6578749058025624,
+    "dividend": {
+      "rate": 0,
+      "yield": 0,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:28:00.140817"
+  },
+  "2914": {
+    "price": 6143.0,
+    "change": 97.0,
+    "changePercent": 1.604366523321204,
+    "dividend": {
+      "rate": 266.0,
+      "yield": 4.33,
+      "vestingMonths": [
+        3,
+        9
+      ],
+      "payoutMonths": [
+        6,
+        12
+      ]
+    },
+    "updatedAt": "2026-12-25T07:28:00.804568"
+  }
+}
